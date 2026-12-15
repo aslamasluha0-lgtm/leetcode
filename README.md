@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0414-third-maximum-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0414-third-maximum-number) |
 | [0605-can-place-flowers](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0605-can-place-flowers) |
+| [0875-koko-eating-bananas](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
+| [0875-koko-eating-bananas](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
 | ------- |
