@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1929-concatenation-of-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/1768-merge-strings-alternately) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Binary Search
 |  |
 | ------- |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/0875-koko-eating-bananas) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/aslamasluha0-lgtm/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Math
 |  |
 | ------- |
